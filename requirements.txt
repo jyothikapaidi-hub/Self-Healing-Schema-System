@@ -1,0 +1,16 @@
+# AI Schema Healing System – Python dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Core ──────────────────────────────────────────────────────────────────────
+streamlit>=1.35.0
+pandas>=2.0.0
+
+# ── Fuzzy matching ────────────────────────────────────────────────────────────
+rapidfuzz>=3.6.0
+
+# ── HTTP / Ollama ─────────────────────────────────────────────────────────────
+requests>=2.31.0
+
+# ── Optional (kept for compatibility if existing code uses it) ────────────────
+fuzzywuzzy>=0.18.0
+python-Levenshtein>=0.25.0   # speeds up fuzzywuzzy
